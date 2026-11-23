@@ -151,6 +151,7 @@ libxshmfence = library(
   gnu_symbol_visibility: visibility,
   include_directories: 'src',
   version: '1.0.0',
+  darwin_versions: [ '2.0.0', '2.0.0' ],
   install: true,
 )
 
